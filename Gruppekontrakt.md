@@ -1,0 +1,74 @@
+# Samarbejdsaftale / Gruppekontrakt
+
+## Forventninger
+
+* Det forventes at gruppemedlemmerne så vidt som muligt forstår fagets stof forud for gruppemøderne.
+
+* Gruppemedlemmerne bestræber sig på at fremstille et projekt som er tilfredsstillende.
+
+* Det forventes, at alle gruppemedlemmer er fysisk og mentalt til stede.
+
+## Hvad motiverer den enkelte i gruppen til at gøre en indsats?
+
+* Ansvarsfølelsen over for de andre i gruppen gør at man yder en bedre præstation.
+
+* Den endelige karakter. Vi går efter et højt niveau.
+
+* Den personlige læring.
+
+## Arbejdstider
+
+* Mødetid
+
+* Afslutningstid
+
+* Hjemmearbejde
+
+## Gruppemøder
+
+* Begrundelse for udeblivelse
+
+* Hvis man kommer for sent (gruppen taler om det)
+
+* Giv besked ved forsinkelse
+
+* Ordstyrer kalder til ro, alle bevarer faglighed
+
+## Organisering af møder
+
+* Til hvert møde har vi en referent og en ordstyrer.
+
+* Referent tager noter under mødet, fører logbog jf. logbogs skabelonen, der indsendes mødeindkaldelse samt link til logbog til vejleder hver fredag.
+
+* Logbogen indeholder vejlederreferat og mødereferat.
+
+* Ordstyrer og referent bestemmes ud fra denne liste
+
+	* Mads
+
+	* Anders
+
+	* Andreas Nielsen
+
+	* Andreas Hansen
+
+	* Emil
+
+	* Jacob
+
+* Den tidligere referent er ordstyrer til næste møde. Rollerne rokerer ved hvert møde.
+
+## Vejledermøder
+
+* Der afholdes ét vejledermøde hver uge.
+
+* Referent indkalder vejleder til møde hver uge med lokale og link til dagsorden samt logbog.
+
+## Brug og revision af samarbejdsaftalen
+
+* Gruppekontrakten bruges løbende. 
+
+* Kontrakten tages i brug ved konflikter. 
+
+* Aftalen kan revideres ved fuld enighed i gruppen, undtaget yderst ekstreme tilfælde.
+
