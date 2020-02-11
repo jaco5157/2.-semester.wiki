@@ -85,6 +85,8 @@
 
 ![Belbin teamroller](https://handicapmidler.dk/images/belbin.png)
 
+* Når går i stå med arbejdet skal folk træde i karakter med vores teamroller i forhold til Belbin
+
 ### Styrker:
 
 * Sober, strategisk og objektiv. Ser alle
