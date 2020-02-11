@@ -18,11 +18,11 @@
 
 ## Arbejdstider
 
-* Mødetid
+* Mødetid - Vi mødes kl 9.15
 
-* Afslutningstid
+* Afslutningstid - Vi slutter kl 16, med mindre andet aftales i gruppen på dagen
 
-* Hjemmearbejde
+* Hjemmearbejde - Uddeles i fællesskab og laves til aftalt tid
 
 ## Gruppemøder
 
