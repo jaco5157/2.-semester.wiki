@@ -6,7 +6,7 @@ Dette er en vejlederkontrakt mellem vejleder Jeppe Schmidt og gruppe 01 (Anders 
 
 | Dato       | Afsnit                       | Ændring                 |
 |------------|------------------------------|-------------------------|
-| 11-02-2020 |  Møder, Vejledning, Brud | Sektionerne er tilføjet |
+| 11-02-2020 |  Møder, Vejledning, Brud     | Sektionerne er tilføjet |
 
 ## 1. Møder
 
@@ -17,7 +17,7 @@ Dette er en vejlederkontrakt mellem vejleder Jeppe Schmidt og gruppe 01 (Anders 
 * Mødeindkaldelser.
   * Gruppens referent indkalder hver uge senest fredag klokken 18:00 til næste uges møde på Outlook.
   * Ved udeblivelse skal vejleder senest mandag klokken 12:00 før aftalt møde afgive besked på Outlook til alle i gruppen.
-  * Skal indeholde: Mødeindkaldelse (Dato, tid og sted), agenda, logbog fra sidste møde
+  * Skal indeholde: Mødeindkaldelse (dato, tid og sted), agenda, logbog fra sidste møde
 
 ## 2. Vejledning
 * Gruppen.
