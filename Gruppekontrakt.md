@@ -87,7 +87,27 @@
 
 ### Styrker:
 
-* 
+* Sober, strategisk og objektiv. Ser alle
+muligheder og konkluderer herefter.
+* Samarbejdsvillig, indsigtsfuld og
+diplomatisk. Lytter og undgår
+gnidninger
+* Udadvendt, entusiastisk, kommunikativ.
+Udforsker muligheder og udvikler
+kontakter.
+* Moden, selvsikker, identificerer talent.
+Afklarer mål. Delegerer effektivt.
+* Udfordrende, dynamisk, trives under
+pres. Har drivet og modet til at
+overvinde forhindringer.
+* Omhyggelig, samvittighedsfuld,
+ængstelig. Søger efter fejl. Finpudser
+og fuldender.
+* Praktisk, pålidelig, effektiv. Vender
+idéer til handling og organiserer det
+arbejde, der skal gøres.
 
 ### Svagheder:
 
+* Mangler opstarter der kan komme med kreative bidrag og problemløsninger
+* Mangler specialist der kan bidrage med viden inden og færdigheder
