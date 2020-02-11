@@ -84,3 +84,10 @@
 ## Belbin
 
 ![Belbin teamroller](https://handicapmidler.dk/images/belbin.png)
+
+### Styrker:
+
+* 
+
+### Svagheder:
+
