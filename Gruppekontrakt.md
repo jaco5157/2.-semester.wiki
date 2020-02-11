@@ -3,7 +3,7 @@
 | Dato       | Afsnit                                                                                         | Ændring                 |
 |------------|------------------------------------------------------------------------------------------------|-------------------------|
 | 04-02-2020 | Forventninger Motivation Arbejdstider Gruppemøder Organisering af møder Vejledermøder Revision | Sektionerne er tilføjet |
-| 11-02-2020 | Arbejdstider Gruppemøder                                                                       | Sektionerne revideres    |
+| 11-02-2020 | Arbejdstider Gruppemøder Belbin                                                                       | Sektionerne revideres, Belbin tilføjes    |
 
 ## Forventninger
 
@@ -81,3 +81,6 @@
 
 * Aftalen kan revideres ved fuld enighed i gruppen, undtaget yderst ekstreme tilfælde.
 
+##
+
+![Belbin teamroller](https://handicapmidler.dk/images/belbin.png)
