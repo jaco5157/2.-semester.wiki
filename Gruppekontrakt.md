@@ -1,5 +1,10 @@
 # Samarbejdsaftale / Gruppekontrakt
 
+| Dato       | Afsnit                                                                                         | Ændring                 |
+|------------|------------------------------------------------------------------------------------------------|-------------------------|
+| 04-02-2020 | Forventninger Motivation Arbejdstider Gruppemøder Organisering af møder Vejledermøder Revision | Sektionerne er tilføjet |
+| 11-02-2020 | Arbejdstider Gruppemøder                                                                       | Sektionerne revideres    |
+
 ## Forventninger
 
 * Det forventes at gruppemedlemmerne så vidt som muligt forstår fagets stof forud for gruppemøderne.
