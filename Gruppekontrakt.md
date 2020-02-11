@@ -36,6 +36,8 @@
 
 * Ordstyrer kalder til ro, alle bevarer faglighed
 
+* Ved sygdom skal der meldes ud tidligst muligt, helst dagen før
+
 ## Organisering af møder
 
 * Til hvert møde har vi en referent og en ordstyrer.
