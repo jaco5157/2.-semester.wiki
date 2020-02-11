@@ -28,7 +28,7 @@
 
 * Begrundelse for udeblivelse
 
-* Hvis man kommer for sent (gruppen taler om det)
+* Hvis man kommer for sent (Gives der kage)
 
 * Giv besked ved forsinkelse
 
