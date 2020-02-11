@@ -24,6 +24,8 @@
 
 * Hjemmearbejde - Uddeles i fællesskab og laves til aftalt tid
 
+* Der holdes 30 min pause + 2 x 10min i løbet af dagen
+
 ## Gruppemøder
 
 * Begrundelse for udeblivelse
