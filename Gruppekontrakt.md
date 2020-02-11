@@ -81,6 +81,6 @@
 
 * Aftalen kan revideres ved fuld enighed i gruppen, undtaget yderst ekstreme tilfælde.
 
-##
+## Belbin
 
 ![Belbin teamroller](https://handicapmidler.dk/images/belbin.png)
