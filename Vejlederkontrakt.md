@@ -12,7 +12,7 @@ Dette er en vejlederkontrakt mellem vejleder Jeppe Schmidt og gruppe 01 (Anders 
 
 * Aftalt mødetid.  
   * Gruppen har som minimum 45 minutters vejledning per uge.
-  * Mødetid er hver tirsdag klokken XX:XX i lokale ?
+  * Mødetid er hver tirsdag klokken 14:15, gruppen booker et lokale til hvert møde som kommer til at fremgå i invitationen til kommende møde.
 
 * Mødeindkaldelser.
   * Gruppens referent indkalder hver uge senest fredag klokken 18:00 til næste uges møde på Outlook.
