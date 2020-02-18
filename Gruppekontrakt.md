@@ -33,7 +33,7 @@
 
 ## Gruppemøder
 
-* Begrundelse for udeblivelse
+* Hvis man ikke kan komme til gruppemøder skal man give en begrundelse til gruppen for udeblivelsen.
 
 * Hvis man kommer for sent (Gives der kage)
 
@@ -85,7 +85,7 @@
 
 ![Belbin teamroller](https://handicapmidler.dk/images/belbin.png)
 
-* Når går i stå med arbejdet skal folk træde i karakter med vores teamroller i forhold til Belbin
+* Når gruppen går i stå med arbejdet skal folk træde i karakter med vores teamroller i forhold til Belbin
 
 ### Styrker:
 
